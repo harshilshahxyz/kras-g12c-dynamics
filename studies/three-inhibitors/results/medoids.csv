@@ -1,0 +1,16 @@
+method,k,cluster,n,drug,run,anchor,time_ns,volume_A3
+main,3,1,55,olomorasib,D,4,1553.003106,347.203125
+main,3,2,70,sotorasib,5,10,3896.007792,548.015625
+main,3,3,55,olomorasib,A,9,3623.007246,604.96875
+main,2,1,63,olomorasib,D,4,1553.003106,347.203125
+main,2,2,117,olomorasib,B,8,3105.00621,596.53125
+main,4,1,55,olomorasib,D,4,1553.003106,347.203125
+main,4,2,40,sotorasib,1,1,520.00104,508.78125
+main,4,3,42,sotorasib,5,10,3896.007792,548.015625
+main,4,4,43,olomorasib,A,9,3623.007246,604.96875
+probe12,3,1,54,divarasib,E,4,1451.002902,451.40625
+probe12,3,2,57,sotorasib,5,10,3896.007792,600.75
+probe12,3,3,69,olomorasib,A,9,3623.007246,664.875
+consensus,3,1,57,olomorasib,D,4,1553.003106,321.890625
+consensus,3,2,25,sotorasib,1,7,2858.005716,328.21875
+consensus,3,3,98,olomorasib,D,7,2847.005694,488.953125

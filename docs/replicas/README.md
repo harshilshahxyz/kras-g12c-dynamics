@@ -27,6 +27,8 @@ With the primary sampling times, switch I changed matches for 32 of 60 frames, s
 
 These counts depend on the sampling times. The change in ordering persists across all three sets, but it offers little evidence of a distinctive switch effect. A control window can change its closest match even when two alternatives fit almost equally well.
 
+The [three-inhibitor follow-up](../three-inhibitors/README.md) tests how long disagreements last in 45 windows sampled about 1 ns apart. It uses different sampling times and a shared residue set.
+
 ## Sampling and comparison
 
 We used the five 10 µs `Full` replicas in [Zenodo 3711537](https://zenodo.org/records/3711537). The separate `NAc` simulations have a different setup and were excluded. We read 36 frames per replica from the original Desmond trajectories. We used the same frame indices across runs, without selecting frames by state or structural similarity.

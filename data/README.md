@@ -4,6 +4,8 @@ Our [inventory](manifest.csv) covers 76 files totaling 106.8 GB across three Zen
 
 The [first analysis](../docs/analysis.md) uses 12 representative structures from the sotorasib record. The [five-replica comparison](../docs/replicas/README.md) adds 180 sampled frames from the same study. We include centered alpha-carbon coordinates for offline reproducibility. The full trajectories remain outside the repository.
 
+The [three-inhibitor study](../docs/three-inhibitors/README.md) uses 855 frames across 15 runs. Its 60 sotorasib comparison snapshots overlap the earlier sample. We include computed distances, counts, structural comparisons and SHA-256 fingerprints of the selected inputs. The analysis reads partial ZIP members by HTTP byte range. These checks cannot verify the MD5 checksum of an entire archive.
+
 ## Sources
 
 | Deposit | Contents | File count | Total size |
@@ -14,7 +16,7 @@ The [first analysis](../docs/analysis.md) uses 12 representative structures from
 
 Tatu Pantsar released the [sotorasib data](https://doi.org/10.5281/zenodo.3711537) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We describe the transformations for the [12 representative structures](../docs/analysis.md#figure-credits) and the [trajectory samples](../docs/replicas/README.md#data-and-validation) separately.
 
-[Leini et al. (2025)](https://doi.org/10.1038/s41598-025-07532-2) describe the divarasib and olomorasib data as freely available. Neither record lists an explicit reuse license. We include their public file metadata only. Access to [Desmond software](https://www.deshawresearch.com/resources.html) is licensed separately.
+[Leini et al. (2025)](https://doi.org/10.1038/s41598-025-07532-2) describe the divarasib and olomorasib data as freely available. Neither record lists an explicit reuse license. We provide their file metadata and our derived measurements. We do not distribute their original coordinates, topologies or trajectories. Access to [Desmond software](https://www.deshawresearch.com/resources.html) is licensed separately.
 
 ## File verification
 

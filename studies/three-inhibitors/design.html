@@ -1,0 +1,111 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KRAS in motion • Three inhibitors | VoGro Labs</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#122038;font:17px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+a{color:#2548da;text-underline-offset:3px}.contents,section,footer,.intro{width:min(1050px,90%);margin:auto}.contents,.flex{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.flex{justify-content:space-between}.contents{padding:18px 0;border-bottom:1px solid #bfcad9;font-size:15px}.contents a{color:inherit;text-decoration:none}.contents a:hover{text-decoration:underline}
+.hero{background:#324862;color:white}.intro{display:grid;grid-template-columns:1.24fr 1fr;gap:6%;padding:55px 0;align-items:center}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(40px,5.6vw,69px);letter-spacing:-.067em;line-height:1.1;margin:16px 0}h2{font-size:clamp(29px,4vw,42px);letter-spacing:-.05em;line-height:1.1;margin:10px 0 18px}h3{font-size:21px;letter-spacing:-.035em;margin:25px 0 9px}p{max-width:79ch;margin:10px 0 18px}
+.intro p{color:#edf2fc;font-size:20px;line-height:1.45}.key,small{font:12px/1.5 ui-monospace,Menlo,monospace;letter-spacing:.07em;text-transform:uppercase;color:#2449ce}.hero .key,.hero small{color:#d8e4ff}.hero small{letter-spacing:.02em;text-transform:none}.hero b{font-size:17px}.hero figure{margin:0;border:1px solid #627996;padding:23px}.bar{height:8px;background:#546a86;margin:7px 0 15px}.bar div{background:#b0c5ff;height:100%}
+section,footer{padding:44px 0;border-bottom:1px solid #bfcad9}table{border-collapse:collapse;width:100%;font-size:15px}td,th{padding:10px 9px;text-align:right;white-space:nowrap}td:first-child,th:first-child{text-align:left}td{border-bottom:1px solid #d9e2ee}th{background:#edf2f9;font-size:14px}td:first-child{font-weight:550}.scroll{max-width:100%;overflow:auto;margin:10px 0 17px}
+.note,figcaption,footer{color:#4b607d;font-size:15px}
+label,select,summary{font:500 15px/1.35 "Helvetica Neue",Helvetica,Arial,sans-serif}select{padding:7px;background:white;border:1px solid #98abc4;color:inherit;border-radius:3px;max-width:100%;margin:3px 0}summary{cursor:pointer;color:#2548da;margin:14px 0}details p{font-size:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}.grid>div{min-width:0}
+#chart svg{width:100%;display:block}.legend{display:flex;gap:15px;flex-wrap:wrap;font-size:14px}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px}.sequence{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:3px;margin:6px 0 10px}.sequence div{display:grid;place-items:center;background:#eef2f9;height:36px;font:14px ui-monospace,Menlo,monospace}.sequence .hit{background:#2548da;color:white}
+#trace{padding:16px 0}.controls{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:22px}.controls label{display:flex;gap:8px;align-items:center}.tag{font-weight:550;letter-spacing:-.02em}
+@media(max-width:800px){.intro,.grid{grid-template-columns:1fr;gap:20px}.contents{gap:13px}.hero figure{padding:18px}.intro{padding:38px 0}section{padding:33px 0}.intro p{font-size:18px}.sequence div{font-size:11px}.sequence{gap:1px}body{font-size:16px}.controls{gap:8px}.hero figure .flex{gap:5px}td,th{padding:8px 6px}}
+@media print{.hero,.bar,.hit,th,td{-webkit-print-color-adjust:exact;print-color-adjust:exact}.contents{display:none}.intro{padding:25px 0}section{break-inside:avoid;padding:16px 0}body{font-size:13px}td,th{font-size:12px}.scroll{overflow:visible}a{color:inherit}}
+@@HEADER_CSS@@
+</style>
+<body>
+@@HEADER@@
+<div class="hero"><div class="intro"><div><div class="key">KRAS G12C &nbsp; / &nbsp; Three inhibitors</div><h1>KRAS in motion</h1><p>When two KRAS structures look alike overall, do their flexible switches agree? We compared 180 snapshots across 15 simulations and followed 45 short stretches of motion.</p><small>Exploratory analysis &nbsp;·&nbsp; 12 December 2026 &nbsp;·&nbsp; 855 frames</small></div>
+<figure><b>How often did either switch pick a different match?</b><div id="bars" style="margin-top:18px"></div><small>60 snapshots per drug · 5 runs × 12 snapshots</small></figure></div></div>
+<main>
+<nav class="contents" aria-label="In this study"><a href="#drugs">Drugs</a><a href="#time">Persistence</a><a href="#pocket">Pocket</a><a href="#partners">Partners</a><a href="#variants">Variants</a><a href="#sources">Sources</a></nav>
+<section id="drugs"><div class="key">01 &nbsp; / &nbsp; Drug comparison</div><h2>One protein, three bound inhibitors</h2>
+<p>Sotorasib targets KRAS G12C in a subset of non-small cell lung cancers. Here we examine structures of KRAS bound to three inhibitors. The simulations come from two studies with different starting models and protocols. They cannot tell us which drug works better in patients.</p>
+<p>For each snapshot, we found the closest of the other 11 in its run. We repeated that choice for Switch I (residues 25–40) and Switch II (58–72), using the same alignment. The table counts disagreements with the whole protein. A snapshot can count for both switches.</p>
+<div id="score"></div><p id="control"></p>
+<details><summary>See all 15 runs and the alignment check</summary><div id="perrun"></div>
+<p>Each comparison fits 164 shared Cα positions, residues 2–165. The second fit excludes both switches. Each run’s control is the median count across 5,800 pairs of non-overlapping stretches of lengths 16 and 15 outside both switches. A high control count leaves little room to distinguish regions.</p>
+<p>We reproduced the original <a href="https://github.com/harshilshahxyz/kras-g12c-dynamics/tree/main/docs/replicas">47/60 sotorasib result</a> on its own 165-site, roughly 10 μs grid. For the three-way comparison, we used the first 5 μs and rounded targets 390 ns apart to available trajectory block starts. Exact sampling times differ by drug.</p></details>
+<h3>Which residues are near the inhibitor?</h3>
+<p>Each cell counts snapshots with a protein and ligand heavy atom within the selected distance. Lys16 stood out across all five runs per drug. The six rows have the largest differences in counts at 4 Å, excluding the covalent anchor Cys12. Change the cutoff to see which differences persist.</p>
+<label>Contact cutoff <select id="cut"><option value="4">4.0 Å</option><option value="45">4.5 Å</option><option value="5">5.0 Å</option></select></label>
+<div id="contact"></div><p class="note">These distances describe proximity. They do not measure interaction energy, chemical reactivity or binding strength. The residue selection is exploratory.</p>
+</section>
+<section id="time"><div class="key">02 &nbsp; / &nbsp; Persistence</div><h2>Does the same mismatch last?</h2>
+<p>We tracked three windows in each run, keeping the same 11 candidate structures for 16 consecutive samples about 1 ns apart. The whole protein and a switch can keep disagreeing while picking different neighbors at each step.</p>
+<p id="persist"></p><div id="pers"></div>
+<p class="note">“Throughout” requires disagreement at every recorded sample. The stricter test requires all three original choices to stay fixed. “At end” allows agreement in between. Each denominator counts windows that started with a disagreement.</p>
+<h3>Inspect a window</h3><div class="controls"><label>Simulation <select id="run"></select></label><label>Window <select id="interval"></select></label></div><div id="trace"></div>
+<p class="note">Numbers identify the chosen snapshot within the run. Blue cells show a switch choosing a different snapshot from the whole protein. The data cannot resolve changes between samples or tell us how long a match lasts beyond 15 ns.</p></section>
+<section id="pocket"><div class="key">03 &nbsp; / &nbsp; Switch II pocket</div><h2>How much space does the protein leave?</h2>
+<p>We measured the space a 1.4 Å probe could occupy near the sotorasib site in <a href="https://www.rcsb.org/structure/6OIM">6OIM</a> after digitally removing the ligand and solvent. This is a local volume estimate. The protein remains in its drug-bound shape.</p>
+<div id="pstat"></div><p class="note">Volumes and elongation are medians of five run medians. Elongation divides the longest by the shortest principal spread. The last three columns count snapshots in each shape group.</p>
+<div class="controls"><label>Simulation <select id="pRun"></select></label><label>View <select id="mode"><option value="0">12 snapshots</option><option value="4">Window 1</option><option value="8">Window 2</option><option value="12">Window 3</option></select></label><label>Measure <select id="measure"><option value="volume_A3">Volume (Å³)</option><option value="elongation">Elongation</option></select></label></div>
+<div id="chart"></div><div id="legend" class="legend"></div>
+<p id="clust"></p><details><summary>See the probe, region and cluster checks</summary><div id="robust"></div><div id="tests"></div>
+<p>We placed grid points 0.75 Å apart within 3 Å of a 6OIM ligand atom and 6 Å of Switch II. We excluded points that clash with any protein heavy atom plus the probe radius. The consensus check keeps only points within 3 Å of a ligand in at least half of the 180 snapshots.</p>
+<p>We grouped snapshots by overlap of available grid points using Jaccard distance and k-medoids. Additional frames inherit the nearest representative. A silhouette close to zero suggests overlapping groups. The adjusted Rand index (ARI) measures agreement with the three-group analysis, where 1 means identical assignments up to relabeling.</p></details></section>
+<section id="partners"><div class="key">04 &nbsp; / &nbsp; Binding partners</div><h2>How close are the switches to RAF and SOS complexes?</h2>
+<p>We aligned the common positions outside both switches, then measured how far each switch lay from the corresponding crystal structure. Lower values mean closer backbone geometry. Each number is the median of five run medians in Å.</p>
+<div id="ref"></div><p id="refnote"></p>
+<p>RAF1 binds wild-type KRAS with a GTP analogue in <a href="https://www.rcsb.org/structure/6VJJ">6VJJ</a>. SOS1 binds nucleotide-free KRAS G12C with additional substitutions in <a href="https://www.rcsb.org/structure/6EPL">6EPL</a>. Different nucleotides, sequences and partners all affect the comparison. Distances cannot predict whether RAF or SOS would bind.</p>
+<details><summary>Inspect each reference and the spread across runs</summary><label>Crystal <select id="reference"></select></label><div id="refall"></div><p>All six comparisons use a common 130-site alignment outside the switches. The 6OIM crystal lacks residues 105–107 and has three other substitutions beyond G12C.</p></details></section>
+<section id="variants"><div class="key">05 &nbsp; / &nbsp; GDP-bound variants</div><h2>Switch II differs most in the G12D examples</h2>
+<p>We compared GDP-bound structures without a switch-pocket inhibitor. The wild-type and G12C structures look similar in Switch II. The G12D example differs from both by about 3.8 Å. The two wild-type chains provide a check on variation within one crystal.</p><div id="vm"></div>
+<p>The first G12D structure also has C118S. A second G12D structure lacks five resolved Switch II residues. Comparing the same ten positions across both structures gives a similar G12C–G12D difference.</p>
+<div id="vm2"></div><p class="note">The reduced comparison omits residues 60–64 everywhere. We did not fill the missing coordinates. Crystal packing, construct differences and individual conformations limit what these examples tell us about mutation effects in cells.</p>
+<h3>What would test this further?</h3><p>Repeat the contact and pocket comparisons on the 15 unused runs for each newer inhibitor. Keep the cutoffs fixed and check whether the same residues stand out. Use matched GDP-bound ensembles to test whether the G12D difference persists beyond these crystals.</p></section>
+</main>
+<footer id="sources"><div class="key">Sources and scope</div><p>VoGro Labs reanalysis of public data. We sampled existing simulations. Frames from the same run are correlated. No new trajectories, clinical outcomes, free radicals or binding rates were measured.</p>
+<p><a href="https://doi.org/10.1038/s41598-020-68950-y">Pantsar (2020)</a> · <a href="https://zenodo.org/records/3711537">Sotorasib, Full 1–5</a>, Tatu Pantsar, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We selected, aligned and compared frames.<br>
+<a href="https://doi.org/10.1038/s41598-025-07532-2">Leini et al. (2025)</a> · <a href="https://zenodo.org/records/8332412">Divarasib</a> and <a href="https://zenodo.org/records/8332200">olomorasib</a>, Renne Leini and Tatu Pantsar, runs A–E of 20 each.<br>
+<a href="https://www.cancer.gov/about-cancer/treatment/drugs/sotorasib">National Cancer Institute · Sotorasib</a> · <a href="https://github.com/harshilshahxyz/kras-g12c-dynamics">Original analysis</a></p>
+<p id="pdb"></p></footer>
+<script>
+const d=@@DATA@@;
+const $=id=>document.getElementById(id), cap=s=>s[0].toUpperCase()+s.slice(1),n=(v,k=2)=>Number(v).toFixed(k),sum=k=>d.summary.reduce((a,b)=>a+Number(b[k]),0),drugs=d.summary.map(r=>r.drug),range=a=>n(Math.min(...a))+'–'+n(Math.max(...a)),median=a=>a.map(Number).sort((a,b)=>a-b)[Math.floor(a.length/2)],label=r=>cap(r.drug)+' '+r.run;
+function table(id,h,rows){$(id).innerHTML='<div class="scroll" tabindex="0"><table><thead><tr>'+h.map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
+function opts(id,rows){$(id).innerHTML=rows.map(([v,t])=>'<option value="'+v+'">'+t+'</option>').join('')}
+$('bars').innerHTML=d.summary.map(r=>'<div class="flex" style="margin-top:14px"><span>'+cap(r.drug)+'</span><b>'+r.all_either+' / 60</b></div><div class="bar"><div style="width:'+r.all_either/60*100+'%"></div></div>').join('');
+table('score',['Inhibitor','Switch I','Switch II','Either','Either, switches excluded from fit'],d.summary.map(r=>[cap(r.drug),r.all_I_changed,r.all_II_changed,r.all_either+' / 60',r.core_either+' / 60']));
+$('control').textContent='Across all three drugs, '+sum('all_either')+' of 180 snapshots changed matches. The switch pair exceeded the median for comparable regions in '+sum('above_control')+' of 15 runs. A different match alone gives little evidence of a switch-specific effect.';
+table('perrun',['Run','Switch I','Switch II','Either / 12','Control median','Either, second fit'],d.run_stats.map(r=>[label(r),r.all_I_changed,r.all_II_changed,r.all_either,n(r.control_median,1),r.core_either]));
+function spread(r){const a=drugs.map(x=>+r[x+'4']);return Math.max(...a)-Math.min(...a)}
+const top6=d.contact_totals.filter(r=>r.residue!='12').sort((a,b)=>spread(b)-spread(a)).slice(0,6);
+function contacts(){table('contact',['Residue',...drugs.map(cap)],top6.map(r=>[cap(r.aa.toLowerCase())+r.residue,...drugs.map(x=>{let v=r[x+$('cut').value];return '<div style="padding:3px 8px;background:linear-gradient(to right,#d9e6ff '+v/60*100+'%,transparent 0)">'+v+' / 60</div>'})]))}
+$('cut').onchange=contacts;contacts();
+$('persist').textContent='Of 45 windows, '+sum('start')+' started with a disagreement. In '+sum('any15')+', at least one switch disagreed at every sample. Only '+sum('triplet15')+' window kept all three original choices throughout. After 1 ns, '+sum('triplet1')+' still had their starting choices.';
+table('pers',['Inhibitor','At start','Throughout','Same three choices','At end'],d.summary.map(r=>[cap(r.drug),r.start+' / 15',...[r.any15,r.triplet15,r.end].map(x=>x+' / '+r.start)]));
+for (const id of ['run','pRun'])opts(id,d.run_stats.map(r=>[label(r),label(r)]));
+const filter=(key,run)=>d[key].filter(r=>label(r)===$(run).value);
+function interval(){opts('interval',filter('persistence','run').map(r=>[r.anchor,n(r.time_ns,1)+' ns start']));trace()}
+function trace(){let rows=filter('nearest','run').filter(r=>r.anchor===$('interval').value);$('trace').innerHTML=['Lag (ns)','Whole protein','Switch I','Switch II'].map((l,i)=>'<small>'+l+'</small><div class="sequence">'+rows.map(r=>{let v=r[['lag','whole_choice','I_choice','II_choice'][i]];return '<div class="'+(i>1&&v!=r.whole_choice?'hit':'')+'">'+v+'</div>'}).join('')+'</div>').join('')}
+$('run').onchange=interval;$('interval').onchange=trace;interval();
+table('pstat',['Inhibitor','Volume (Å³)','Elongation','Group 1','Group 2','Group 3'],d.summary.map(r=>[cap(r.drug),n(r.volume_A3,0),n(r.elongation),r.group1,r.group2,r.group3]));
+const colors=['#2548e2','#148477','#b75126'];
+$('legend').innerHTML=colors.map((c,j)=>'<span><i class="dot" style="background:'+c+'"></i>Group '+(j+1)+'</span>').join('');
+function chart(){
+const a=$('mode').value,k=$('measure').value,v=filter('geometry','pRun').filter(r=>a==0?r.lag==0:r.anchor==a),times=v.map(r=>+r.time_ns),ys=v.map(r=>+r[k]),f=k=='volume_A3'?0:1,w=Math.max(300,$('chart').clientWidth),h=250,lo=Math.min(...ys)*.91,hi=Math.max(...ys)*1.05,X=t=>49+(w-80)*(t-times[0])/(times.at(-1)-times[0]),Y=y=>18+186*(hi-y)/(hi-lo);
+let svg='<svg role="img" aria-label="Pocket measurements by time" viewBox="0 0 '+w+' '+h+'" style="font:12px Helvetica,Arial;fill:#4b607d">';
+for(let i=0;i<=4;i++){let m=lo+(hi-lo)*i/4;svg+='<path stroke="#d6dfec" d="M49 '+Y(m)+' H'+(w-31)+'"/><text x="40" y="'+(Y(m)+4)+'" text-anchor="end">'+n(m,f)+'</text>'}
+for(let j of (w>520?[0,3,6,9,v.length-1]:[0,Math.floor(v.length/2),v.length-1]))svg+='<text text-anchor="middle" x="'+X(times[j])+'" y="226">'+n(times[j],0)+' ns</text>';
+if(a!=0)svg+='<polyline fill="none" stroke="#a0aec2" stroke-width="2" points="'+v.map((r,j)=>X(times[j])+','+Y(ys[j])).join(' ')+'"/>';
+$('chart').innerHTML=svg+v.map((r,j)=>'<circle cx="'+X(times[j])+'" cy="'+Y(ys[j])+'" r="5.5" fill="'+colors[r.group_main3-1]+'"><title>'+n(times[j],2)+' ns · '+n(ys[j],2)+' · Group '+r.group_main3+'</title></circle>').join('')+'</svg>'}
+for(let id of ['mode','measure','pRun'])$(id).onchange=chart;window.addEventListener('resize',chart);chart();
+$('clust').textContent='Three shape groups give a silhouette score of '+n(d.clusters[0].silhouette)+'. Two groups separated somewhat better (0.26). The three groups overlap. Treat them as a way to browse pocket shapes. These data do not establish three long-lived biological states.';
+table('robust',['Inhibitor','1.4 Å probe','1.2 Å probe','Consensus region'],d.summary.map(r=>[cap(r.drug),...[r.volume_A3,r.probe12_A3,r.consensus_A3].map(v=>n(v,0)+' Å³')]));
+table('tests',['Region and probe','Groups','Silhouette','ARI'],d.clusters.map(r=>[({main:'Reference · 1.4 Å',probe12:'Reference · 1.2 Å',consensus:'Consensus · 1.4 Å'})[r.method],r.k,n(r.silhouette),n(r.ARI_to_main3)]));
+const keys={'6VJJA':'RAF1 · 6VJJ A','6EPLR':'SOS1 · 6EPL R','6OIMA':'Sotorasib · 6OIM A','4OBEA':'Wild type · 4OBE A','4LDJA':'G12C · 4LDJ A','4EPRA':'G12D · 4EPR A'};
+function scores(x,y,k){return d.reference_medians.filter(r=>r.drug==x&&r.reference==y).map(r=>Number(r[k]))}
+table('ref',['Inhibitor','RAF · I','RAF · II','SOS · I','SOS · II'],drugs.map(x=>[cap(x),...['6VJJA','6EPLR'].flatMap(y=>['I_A','II_A'].map(k=>n(median(scores(x,y,k)))))]));
+$('refnote').textContent=['I','II'].map(j=>{const num=drugs.filter(x=>median(scores(x,'6VJJA',j+'_A'))<median(scores(x,'6EPLR',j+'_A'))).length;return 'Switch '+j+' was closer to the RAF reference in '+num+' of 3 drug summaries.'}).join(' ');
+opts('reference',Object.entries(keys));
+function refs(){table('refall',['Inhibitor','Core','Switch I','Switch II'],drugs.map(x=>[cap(x),...['core_A','I_A','II_A'].map(k=>{let a=scores(x,$('reference').value,k);return n(median(a))+' ('+range(a)+')'})]))}
+$('reference').onchange=refs;refs();
+const names={'4OBEA':'WT A','4OBEB':'WT B','4LDJA':'G12C','4EPRA':'G12D · 4EPR','5US4A':'G12D · 5US4'};
+for(let [id,m] of [['vm','GDP'],['vm2','reduced']])table(id,['GDP pair','Core (Å)','I (Å)','II (Å)','II sites'],d.variants.filter(r=>r.mask==m&&(m=='GDP'?r.second!='4OBEB'||r.first=='4OBEA':r.first=='4LDJA'&&['5US4A','4EPRA'].includes(r.second)||r.first=='4EPRA'&&r.second=='5US4A')).map(r=>[names[r.first]+' vs '+names[r.second],n(r.core_A),n(r.I_A),n(r.II_A),r.II_n]));
+$('pdb').innerHTML='RCSB Protein Data Bank · '+[...Object.entries(keys).map(([k,v])=>[k.slice(0,4),v]),['5US4','G12D · 5US4 A']].map(([k,v])=>'<a href="https://www.rcsb.org/structure/'+k+'">'+v+'</a>').join(' / ')+'. WT B uses chain B of 4OBE.';
+</script></html>
