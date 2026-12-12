@@ -1,0 +1,62 @@
+# Local inputs and derived data. Keep the public inventory and guide.
+/data/*
+!/data/README.md
+!/data/manifest.csv
+!/data/raw/
+!/data/processed/
+/data/raw/*
+/data/processed/*
+!/data/raw/.gitkeep
+!/data/processed/.gitkeep
+
+# Generated results. Keep the directory layout in a fresh clone.
+/results/*
+!/results/figures/
+!/results/tables/
+/results/figures/*
+/results/tables/*
+!/results/figures/.gitkeep
+!/results/tables/.gitkeep
+
+# Simulation files, archives and movies saved outside data/
+*_trj/
+*.dtr
+*.cms
+*.mae
+*.maegz
+*.pdb
+*.pse
+*.xtc
+*.trr
+*.dcd
+*.zip
+*.tar
+*.tar.gz
+*.mpg
+*.mp4
+
+# Local credentials and software licenses
+.env
+.env.*
+!.env.example
+*.lic
+*.key
+*.pem
+.schrodinger/
+
+# Python, Jupyter and editor state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
