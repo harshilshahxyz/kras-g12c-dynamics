@@ -2,6 +2,8 @@
 
 [Project overview](../README.md) · [Measurements](sotorasib-rmsd.csv) · [Python analysis](../scripts/compare_snapshots.py)
 
+The [five-replica follow-up](replicas/README.md) compares these rankings with a control based on other segments of the same lengths. It found that a high rate of changed matches also occurs outside the switches.
+
 ### What the snapshots represent
 
 [Tatu Pantsar (2020)](https://doi.org/10.1038/s41598-020-68950-y) identified four metastable states in the study’s `Full` system (residues 1–166), illustrated in Figure 5. The [Zenodo deposit](https://zenodo.org/records/3711537) includes three examples per state. We retained the original state labels and compared all twelve examples.
