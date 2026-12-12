@@ -51,4 +51,12 @@ We modeled three possible paths over 30 months. All three follow the same patter
 
 [Full study and six figures](docs/adolescent-use/README.md) · [Reported figures and simulated data](docs/adolescent-use/tables/) · [Simulation code](scripts/adolescent_use.py) · [Plotting code](scripts/plot_adolescent_use.py)
 
+## Citation and reuse
+
+[Citation metadata](CITATION.cff) credits Harshil Shah for this software. When reusing an analysis, please also cite the studies that provided the data.
+
+- **Code** — Harshil Shah’s original code is available under the [MIT License](LICENSE).
+- **Figures and writing** — Harshil Shah’s original figures and writing are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Credit Harshil Shah, link to the source and license, and indicate any changes.
+- **Third-party material** — The original terms and credits apply to external data and other contributions. See the [simulation sources](data/README.md), [figure credits](docs/analysis.md#figure-credits), [sampled coordinate attribution](docs/replicas/README.md#credit) and [adolescent study sources](docs/adolescent-use/README.md#what-the-studies-measured).
+
 Maintained by [Harshil Shah](https://github.com/harshilshahxyz).

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original studies relevant to your analysis."
+type: software
+title: "KRAS G12C Dynamics and Adolescent Substance Use"
+authors:
+  - family-names: Shah
+    given-names: Harshil
+version: "1.0.0"
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/harshilshahxyz/kras-g12c-dynamics"
+abstract: >-
+  This release contains Python code, figures and tables for two independent
+  analyses. The first compares whole-protein and switch-region structural
+  similarity in five published simulations of sotorasib-bound KRAS G12C.
+  The second summarizes published U.S. data on adolescent cigarette smoking,
+  cannabis use and nicotine vaping and illustrates three hypothetical
+  patterns of use over 30 months. The analyses do not link individual
+  substance use to KRAS mutations or estimate cancer risk.
+  The MIT license applies to Harshil Shah's code. His original figures
+  and writing are licensed under CC BY 4.0. Third-party materials retain
+  their original terms and attribution requirements.
+keywords:
+  - KRAS G12C
+  - molecular dynamics
+  - sotorasib
+  - adolescent health
+  - smoking
+  - vaping
+  - cannabis
