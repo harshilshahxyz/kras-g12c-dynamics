@@ -1,0 +1,271 @@
+product,scenario,month_including_first_use,illustrative_age_at_start_of_month,assumed_days_out_of_30,cumulative_use_days
+Cigarettes,rebound,1,13.100,1,1
+Cigarettes,rebound,2,13.183,1,2
+Cigarettes,rebound,3,13.267,3,5
+Cigarettes,rebound,4,13.350,4,9
+Cigarettes,rebound,5,13.433,7,16
+Cigarettes,rebound,6,13.517,9,25
+Cigarettes,rebound,7,13.600,12,37
+Cigarettes,rebound,8,13.683,14,51
+Cigarettes,rebound,9,13.767,17,68
+Cigarettes,rebound,10,13.850,18,86
+Cigarettes,rebound,11,13.933,20,106
+Cigarettes,rebound,12,14.017,20,126
+Cigarettes,rebound,13,14.100,20,146
+Cigarettes,rebound,14,14.183,20,166
+Cigarettes,rebound,15,14.267,20,186
+Cigarettes,rebound,16,14.350,20,206
+Cigarettes,rebound,17,14.433,15,221
+Cigarettes,rebound,18,14.517,7,228
+Cigarettes,rebound,19,14.600,7,235
+Cigarettes,rebound,20,14.683,24,259
+Cigarettes,rebound,21,14.767,22,281
+Cigarettes,rebound,22,14.850,20,301
+Cigarettes,rebound,23,14.933,20,321
+Cigarettes,rebound,24,15.017,20,341
+Cigarettes,rebound,25,15.100,20,361
+Cigarettes,rebound,26,15.183,20,381
+Cigarettes,rebound,27,15.267,20,401
+Cigarettes,rebound,28,15.350,20,421
+Cigarettes,rebound,29,15.433,20,441
+Cigarettes,rebound,30,15.517,20,461
+Cigarettes,no_dip,1,13.100,1,1
+Cigarettes,no_dip,2,13.183,1,2
+Cigarettes,no_dip,3,13.267,3,5
+Cigarettes,no_dip,4,13.350,4,9
+Cigarettes,no_dip,5,13.433,7,16
+Cigarettes,no_dip,6,13.517,9,25
+Cigarettes,no_dip,7,13.600,12,37
+Cigarettes,no_dip,8,13.683,14,51
+Cigarettes,no_dip,9,13.767,17,68
+Cigarettes,no_dip,10,13.850,18,86
+Cigarettes,no_dip,11,13.933,20,106
+Cigarettes,no_dip,12,14.017,20,126
+Cigarettes,no_dip,13,14.100,20,146
+Cigarettes,no_dip,14,14.183,20,166
+Cigarettes,no_dip,15,14.267,20,186
+Cigarettes,no_dip,16,14.350,20,206
+Cigarettes,no_dip,17,14.433,20,226
+Cigarettes,no_dip,18,14.517,20,246
+Cigarettes,no_dip,19,14.600,20,266
+Cigarettes,no_dip,20,14.683,20,286
+Cigarettes,no_dip,21,14.767,20,306
+Cigarettes,no_dip,22,14.850,20,326
+Cigarettes,no_dip,23,14.933,20,346
+Cigarettes,no_dip,24,15.017,20,366
+Cigarettes,no_dip,25,15.100,20,386
+Cigarettes,no_dip,26,15.183,20,406
+Cigarettes,no_dip,27,15.267,20,426
+Cigarettes,no_dip,28,15.350,20,446
+Cigarettes,no_dip,29,15.433,20,466
+Cigarettes,no_dip,30,15.517,20,486
+Cigarettes,sustained_reduction,1,13.100,1,1
+Cigarettes,sustained_reduction,2,13.183,1,2
+Cigarettes,sustained_reduction,3,13.267,3,5
+Cigarettes,sustained_reduction,4,13.350,4,9
+Cigarettes,sustained_reduction,5,13.433,7,16
+Cigarettes,sustained_reduction,6,13.517,9,25
+Cigarettes,sustained_reduction,7,13.600,12,37
+Cigarettes,sustained_reduction,8,13.683,14,51
+Cigarettes,sustained_reduction,9,13.767,17,68
+Cigarettes,sustained_reduction,10,13.850,18,86
+Cigarettes,sustained_reduction,11,13.933,20,106
+Cigarettes,sustained_reduction,12,14.017,20,126
+Cigarettes,sustained_reduction,13,14.100,20,146
+Cigarettes,sustained_reduction,14,14.183,20,166
+Cigarettes,sustained_reduction,15,14.267,20,186
+Cigarettes,sustained_reduction,16,14.350,20,206
+Cigarettes,sustained_reduction,17,14.433,15,221
+Cigarettes,sustained_reduction,18,14.517,7,228
+Cigarettes,sustained_reduction,19,14.600,7,235
+Cigarettes,sustained_reduction,20,14.683,4,239
+Cigarettes,sustained_reduction,21,14.767,2,241
+Cigarettes,sustained_reduction,22,14.850,1,242
+Cigarettes,sustained_reduction,23,14.933,0,242
+Cigarettes,sustained_reduction,24,15.017,0,242
+Cigarettes,sustained_reduction,25,15.100,0,242
+Cigarettes,sustained_reduction,26,15.183,0,242
+Cigarettes,sustained_reduction,27,15.267,0,242
+Cigarettes,sustained_reduction,28,15.350,0,242
+Cigarettes,sustained_reduction,29,15.433,0,242
+Cigarettes,sustained_reduction,30,15.517,0,242
+Smoked cannabis,rebound,1,13.800,1,1
+Smoked cannabis,rebound,2,13.883,1,2
+Smoked cannabis,rebound,3,13.967,3,5
+Smoked cannabis,rebound,4,14.050,4,9
+Smoked cannabis,rebound,5,14.133,7,16
+Smoked cannabis,rebound,6,14.217,9,25
+Smoked cannabis,rebound,7,14.300,12,37
+Smoked cannabis,rebound,8,14.383,14,51
+Smoked cannabis,rebound,9,14.467,17,68
+Smoked cannabis,rebound,10,14.550,18,86
+Smoked cannabis,rebound,11,14.633,20,106
+Smoked cannabis,rebound,12,14.717,20,126
+Smoked cannabis,rebound,13,14.800,20,146
+Smoked cannabis,rebound,14,14.883,20,166
+Smoked cannabis,rebound,15,14.967,20,186
+Smoked cannabis,rebound,16,15.050,20,206
+Smoked cannabis,rebound,17,15.133,15,221
+Smoked cannabis,rebound,18,15.217,7,228
+Smoked cannabis,rebound,19,15.300,7,235
+Smoked cannabis,rebound,20,15.383,24,259
+Smoked cannabis,rebound,21,15.467,22,281
+Smoked cannabis,rebound,22,15.550,20,301
+Smoked cannabis,rebound,23,15.633,20,321
+Smoked cannabis,rebound,24,15.717,20,341
+Smoked cannabis,rebound,25,15.800,20,361
+Smoked cannabis,rebound,26,15.883,20,381
+Smoked cannabis,rebound,27,15.967,20,401
+Smoked cannabis,rebound,28,16.050,20,421
+Smoked cannabis,rebound,29,16.133,20,441
+Smoked cannabis,rebound,30,16.217,20,461
+Smoked cannabis,no_dip,1,13.800,1,1
+Smoked cannabis,no_dip,2,13.883,1,2
+Smoked cannabis,no_dip,3,13.967,3,5
+Smoked cannabis,no_dip,4,14.050,4,9
+Smoked cannabis,no_dip,5,14.133,7,16
+Smoked cannabis,no_dip,6,14.217,9,25
+Smoked cannabis,no_dip,7,14.300,12,37
+Smoked cannabis,no_dip,8,14.383,14,51
+Smoked cannabis,no_dip,9,14.467,17,68
+Smoked cannabis,no_dip,10,14.550,18,86
+Smoked cannabis,no_dip,11,14.633,20,106
+Smoked cannabis,no_dip,12,14.717,20,126
+Smoked cannabis,no_dip,13,14.800,20,146
+Smoked cannabis,no_dip,14,14.883,20,166
+Smoked cannabis,no_dip,15,14.967,20,186
+Smoked cannabis,no_dip,16,15.050,20,206
+Smoked cannabis,no_dip,17,15.133,20,226
+Smoked cannabis,no_dip,18,15.217,20,246
+Smoked cannabis,no_dip,19,15.300,20,266
+Smoked cannabis,no_dip,20,15.383,20,286
+Smoked cannabis,no_dip,21,15.467,20,306
+Smoked cannabis,no_dip,22,15.550,20,326
+Smoked cannabis,no_dip,23,15.633,20,346
+Smoked cannabis,no_dip,24,15.717,20,366
+Smoked cannabis,no_dip,25,15.800,20,386
+Smoked cannabis,no_dip,26,15.883,20,406
+Smoked cannabis,no_dip,27,15.967,20,426
+Smoked cannabis,no_dip,28,16.050,20,446
+Smoked cannabis,no_dip,29,16.133,20,466
+Smoked cannabis,no_dip,30,16.217,20,486
+Smoked cannabis,sustained_reduction,1,13.800,1,1
+Smoked cannabis,sustained_reduction,2,13.883,1,2
+Smoked cannabis,sustained_reduction,3,13.967,3,5
+Smoked cannabis,sustained_reduction,4,14.050,4,9
+Smoked cannabis,sustained_reduction,5,14.133,7,16
+Smoked cannabis,sustained_reduction,6,14.217,9,25
+Smoked cannabis,sustained_reduction,7,14.300,12,37
+Smoked cannabis,sustained_reduction,8,14.383,14,51
+Smoked cannabis,sustained_reduction,9,14.467,17,68
+Smoked cannabis,sustained_reduction,10,14.550,18,86
+Smoked cannabis,sustained_reduction,11,14.633,20,106
+Smoked cannabis,sustained_reduction,12,14.717,20,126
+Smoked cannabis,sustained_reduction,13,14.800,20,146
+Smoked cannabis,sustained_reduction,14,14.883,20,166
+Smoked cannabis,sustained_reduction,15,14.967,20,186
+Smoked cannabis,sustained_reduction,16,15.050,20,206
+Smoked cannabis,sustained_reduction,17,15.133,15,221
+Smoked cannabis,sustained_reduction,18,15.217,7,228
+Smoked cannabis,sustained_reduction,19,15.300,7,235
+Smoked cannabis,sustained_reduction,20,15.383,4,239
+Smoked cannabis,sustained_reduction,21,15.467,2,241
+Smoked cannabis,sustained_reduction,22,15.550,1,242
+Smoked cannabis,sustained_reduction,23,15.633,0,242
+Smoked cannabis,sustained_reduction,24,15.717,0,242
+Smoked cannabis,sustained_reduction,25,15.800,0,242
+Smoked cannabis,sustained_reduction,26,15.883,0,242
+Smoked cannabis,sustained_reduction,27,15.967,0,242
+Smoked cannabis,sustained_reduction,28,16.050,0,242
+Smoked cannabis,sustained_reduction,29,16.133,0,242
+Smoked cannabis,sustained_reduction,30,16.217,0,242
+Nicotine vaping,rebound,1,14.500,1,1
+Nicotine vaping,rebound,2,14.583,1,2
+Nicotine vaping,rebound,3,14.667,3,5
+Nicotine vaping,rebound,4,14.750,4,9
+Nicotine vaping,rebound,5,14.833,7,16
+Nicotine vaping,rebound,6,14.917,9,25
+Nicotine vaping,rebound,7,15.000,12,37
+Nicotine vaping,rebound,8,15.083,14,51
+Nicotine vaping,rebound,9,15.167,17,68
+Nicotine vaping,rebound,10,15.250,18,86
+Nicotine vaping,rebound,11,15.333,20,106
+Nicotine vaping,rebound,12,15.417,20,126
+Nicotine vaping,rebound,13,15.500,20,146
+Nicotine vaping,rebound,14,15.583,20,166
+Nicotine vaping,rebound,15,15.667,20,186
+Nicotine vaping,rebound,16,15.750,20,206
+Nicotine vaping,rebound,17,15.833,15,221
+Nicotine vaping,rebound,18,15.917,7,228
+Nicotine vaping,rebound,19,16.000,7,235
+Nicotine vaping,rebound,20,16.083,24,259
+Nicotine vaping,rebound,21,16.167,22,281
+Nicotine vaping,rebound,22,16.250,20,301
+Nicotine vaping,rebound,23,16.333,20,321
+Nicotine vaping,rebound,24,16.417,20,341
+Nicotine vaping,rebound,25,16.500,20,361
+Nicotine vaping,rebound,26,16.583,20,381
+Nicotine vaping,rebound,27,16.667,20,401
+Nicotine vaping,rebound,28,16.750,20,421
+Nicotine vaping,rebound,29,16.833,20,441
+Nicotine vaping,rebound,30,16.917,20,461
+Nicotine vaping,no_dip,1,14.500,1,1
+Nicotine vaping,no_dip,2,14.583,1,2
+Nicotine vaping,no_dip,3,14.667,3,5
+Nicotine vaping,no_dip,4,14.750,4,9
+Nicotine vaping,no_dip,5,14.833,7,16
+Nicotine vaping,no_dip,6,14.917,9,25
+Nicotine vaping,no_dip,7,15.000,12,37
+Nicotine vaping,no_dip,8,15.083,14,51
+Nicotine vaping,no_dip,9,15.167,17,68
+Nicotine vaping,no_dip,10,15.250,18,86
+Nicotine vaping,no_dip,11,15.333,20,106
+Nicotine vaping,no_dip,12,15.417,20,126
+Nicotine vaping,no_dip,13,15.500,20,146
+Nicotine vaping,no_dip,14,15.583,20,166
+Nicotine vaping,no_dip,15,15.667,20,186
+Nicotine vaping,no_dip,16,15.750,20,206
+Nicotine vaping,no_dip,17,15.833,20,226
+Nicotine vaping,no_dip,18,15.917,20,246
+Nicotine vaping,no_dip,19,16.000,20,266
+Nicotine vaping,no_dip,20,16.083,20,286
+Nicotine vaping,no_dip,21,16.167,20,306
+Nicotine vaping,no_dip,22,16.250,20,326
+Nicotine vaping,no_dip,23,16.333,20,346
+Nicotine vaping,no_dip,24,16.417,20,366
+Nicotine vaping,no_dip,25,16.500,20,386
+Nicotine vaping,no_dip,26,16.583,20,406
+Nicotine vaping,no_dip,27,16.667,20,426
+Nicotine vaping,no_dip,28,16.750,20,446
+Nicotine vaping,no_dip,29,16.833,20,466
+Nicotine vaping,no_dip,30,16.917,20,486
+Nicotine vaping,sustained_reduction,1,14.500,1,1
+Nicotine vaping,sustained_reduction,2,14.583,1,2
+Nicotine vaping,sustained_reduction,3,14.667,3,5
+Nicotine vaping,sustained_reduction,4,14.750,4,9
+Nicotine vaping,sustained_reduction,5,14.833,7,16
+Nicotine vaping,sustained_reduction,6,14.917,9,25
+Nicotine vaping,sustained_reduction,7,15.000,12,37
+Nicotine vaping,sustained_reduction,8,15.083,14,51
+Nicotine vaping,sustained_reduction,9,15.167,17,68
+Nicotine vaping,sustained_reduction,10,15.250,18,86
+Nicotine vaping,sustained_reduction,11,15.333,20,106
+Nicotine vaping,sustained_reduction,12,15.417,20,126
+Nicotine vaping,sustained_reduction,13,15.500,20,146
+Nicotine vaping,sustained_reduction,14,15.583,20,166
+Nicotine vaping,sustained_reduction,15,15.667,20,186
+Nicotine vaping,sustained_reduction,16,15.750,20,206
+Nicotine vaping,sustained_reduction,17,15.833,15,221
+Nicotine vaping,sustained_reduction,18,15.917,7,228
+Nicotine vaping,sustained_reduction,19,16.000,7,235
+Nicotine vaping,sustained_reduction,20,16.083,4,239
+Nicotine vaping,sustained_reduction,21,16.167,2,241
+Nicotine vaping,sustained_reduction,22,16.250,1,242
+Nicotine vaping,sustained_reduction,23,16.333,0,242
+Nicotine vaping,sustained_reduction,24,16.417,0,242
+Nicotine vaping,sustained_reduction,25,16.500,0,242
+Nicotine vaping,sustained_reduction,26,16.583,0,242
+Nicotine vaping,sustained_reduction,27,16.667,0,242
+Nicotine vaping,sustained_reduction,28,16.750,0,242
+Nicotine vaping,sustained_reduction,29,16.833,0,242
+Nicotine vaping,sustained_reduction,30,16.917,0,242

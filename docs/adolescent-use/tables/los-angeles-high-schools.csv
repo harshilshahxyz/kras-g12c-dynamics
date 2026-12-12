@@ -1,0 +1,13 @@
+product,term,grade,respondents,reported_any_use,published_past_month_percent,source
+Cigarettes,Fall 2015,11,3188,130,4.0,"Lanza et al. (2021), Table 1"
+Cigarettes,Spring 2016,11,3065,119,3.9,"Lanza et al. (2021), Table 1"
+Cigarettes,Fall 2016,12,3143,132,4.2,"Lanza et al. (2021), Table 1"
+Cigarettes,Spring 2017,12,3109,181,5.8,"Lanza et al. (2021), Table 1"
+Smoked cannabis,Fall 2015,11,3188,413,13.0,"Lanza et al. (2021), Table 1"
+Smoked cannabis,Spring 2016,11,3065,493,16.1,"Lanza et al. (2021), Table 1"
+Smoked cannabis,Fall 2016,12,3143,528,16.8,"Lanza et al. (2021), Table 1"
+Smoked cannabis,Spring 2017,12,3109,688,22.1,"Lanza et al. (2021), Table 1"
+Nicotine vaping,Fall 2015,11,3188,183,5.7,"Lanza et al. (2021), Table 1"
+Nicotine vaping,Spring 2016,11,3065,167,5.4,"Lanza et al. (2021), Table 1"
+Nicotine vaping,Fall 2016,12,3143,139,4.4,"Lanza et al. (2021), Table 1"
+Nicotine vaping,Spring 2017,12,3109,232,7.5,"Lanza et al. (2021), Table 1"

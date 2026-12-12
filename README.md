@@ -1,10 +1,19 @@
 ![KRAS G12C Dynamics — the KRAS protein in blue and teal with sotorasib in orange, rendered from PDB 6OIM](docs/figures/kras-g12c.png)
 
-We're studying how **KRAS G12C changes shape when an inhibitor is bound**. This mutation is a [treatment target in a subset of non-small cell lung cancers](https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq). Our independent, non-commercial project uses published molecular dynamics simulations to study the flexible parts of the protein.
+# KRAS G12C dynamics and adolescent substance use
+
+We study how KRAS G12C changes shape and how often adolescents report smoking or vaping. Both projects examine what we can learn from snapshots of a process that changes over time. Our research is independent and non-commercial.
+
+| Study | Question | Evidence |
+| --- | --- | --- |
+| [KRAS G12C](docs/replicas/README.md) | When two protein structures look similar overall, do their flexible regions also match? | Five published simulations of sotorasib-bound KRAS |
+| [Adolescent smoking and vaping](docs/adolescent-use/README.md) | How much does a rebound after a dip change the total days of use? | U.S. survey summaries and three hypothetical scenarios |
+
+The survey summaries and protein simulations have no shared participants or measurements. We cannot use these studies to attribute a mutation to a product or predict an individual's cancer risk.
 
 ## Five simulations of sotorasib-bound KRAS
 
-**Does the closest match for a whole protein also match its two flexible switch regions?**
+KRAS G12C is a [treatment target in a subset of non-small cell lung cancers](https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq). We study how the protein changes shape when an inhibitor is bound.
 
 We sampled 12 frames from each of five [published simulations](https://zenodo.org/records/3711537). Within each run, we found the most similar partner for every frame using 165 backbone positions across the protein. We then repeated the comparison for switch I and switch II separately.
 
@@ -30,6 +39,16 @@ Our [earlier comparison of 12 selected structures](docs/analysis.md) found a cha
 
 Our next question is whether local differences persist across consecutive frames. Our current samples are too far apart to answer it. These structural comparisons cannot establish how well an inhibitor works in patients.
 
-[Related research](docs/analysis.md#related-research) · [Dataset inventory](data/manifest.csv) · [Sources and reuse](data/README.md) · [Figure credits](docs/analysis.md#figure-credits)
+[Related research](docs/analysis.md#related-research) · [KRAS dataset inventory](data/manifest.csv) · [Sources and reuse](data/README.md) · [Figure credits](docs/analysis.md#figure-credits)
+
+## Adolescent smoking and vaping
+
+We compare when teens report first trying cigarettes, smoked cannabis and nicotine vapes. We also examine how use changes over time. In [10 Los Angeles area high schools](https://pmc.ncbi.nlm.nih.gov/articles/PMC8851564/), the share of students reporting past-month nicotine vaping fell from 5.7% to 4.4% and then rose to 7.5%. Those percentages cannot tell us whether the same students stopped and restarted.
+
+We modeled three possible paths over 30 months. All three follow the same pattern for 16 months. In one scenario, use dips and briefly spikes above the previous plateau. Even with that spike, the total comes to **25 fewer days of use** than if use had stayed level. We chose the timing and size of these changes to explore the question.
+
+![Three hypothetical paths over 900 days. The steady path totals 486 days of use, the rebound totals 461, and the drop to zero totals 242.](docs/adolescent-use/figures/06-three-paths.png)
+
+[Full study and six figures](docs/adolescent-use/README.md) · [Reported figures and simulated data](docs/adolescent-use/tables/) · [Simulation code](scripts/adolescent_use.py) · [Plotting code](scripts/plot_adolescent_use.py)
 
 Maintained by [Harshil Shah](https://github.com/harshilshahxyz).
