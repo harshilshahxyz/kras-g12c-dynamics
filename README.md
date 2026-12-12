@@ -2,6 +2,8 @@
 
 # KRAS G12C dynamics and adolescent substance use
 
+[![Zenodo DOI for v1.0.0](https://zenodo.org/badge/DOI/10.5281/zenodo.25122331.svg)](https://doi.org/10.5281/zenodo.25122331) · [GitHub release v1.0.0](https://github.com/harshilshahxyz/kras-g12c-dynamics/releases/tag/v1.0.0)
+
 We study how KRAS G12C changes shape and how often adolescents report smoking or vaping. Both projects examine what we can learn from snapshots of a process that changes over time. Our research is independent and non-commercial.
 
 | Study | Question | Evidence |
@@ -53,7 +55,9 @@ We modeled three possible paths over 30 months. All three follow the same patter
 
 ## Citation and reuse
 
-[Citation metadata](CITATION.cff) credits Harshil Shah for this software. When reusing an analysis, please also cite the studies that provided the data.
+> Shah, H. (2026). *KRAS G12C Dynamics and Adolescent Substance Use* (v1.0.0) [Software]. Zenodo. [10.5281/zenodo.25122331](https://doi.org/10.5281/zenodo.25122331)
+
+The citation above identifies the exact release. The [project DOI](https://doi.org/10.5281/zenodo.25122330) covers all versions. [Citation metadata](CITATION.cff) is available for reference managers. When reusing an analysis, please also cite the studies that provided the data.
 
 - **Code** — Harshil Shah’s original code is available under the [MIT License](LICENSE).
 - **Figures and writing** — Harshil Shah’s original figures and writing are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Credit Harshil Shah, link to the source and license, and indicate any changes.
