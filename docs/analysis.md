@@ -8,7 +8,7 @@ The [five-replica follow-up](replicas/README.md) compares these rankings with a 
 
 [Tatu Pantsar (2020)](https://doi.org/10.1038/s41598-020-68950-y) identified four metastable states in the study’s `Full` system (residues 1–166), illustrated in Figure 5. The [Zenodo deposit](https://zenodo.org/records/3711537) includes three examples per state. We retained the original state labels and compared all twelve examples.
 
-Each file contains protein backbone coordinates. The inhibitor is visible in a separate [rendering of the 6OIM crystal structure](figures/kras-g12c.png). It is absent from these twelve coordinate files, so the measurements describe the protein alone.
+Each file contains protein backbone coordinates. These twelve files omit the inhibitor, so the measurements describe the protein alone. The [6OIM crystal structure](https://www.rcsb.org/structure/6OIM) shows sotorasib bound to KRAS G12C.
 
 ### Our question
 
@@ -74,6 +74,5 @@ The script writes `sotorasib-rmsd.csv` and `closest.csv` in `results/tables/` an
 
 ### Figure credits
 
-- **Crystal structure** — PyMOL rendering of C. Mohr's [PDB 6OIM](https://www.rcsb.org/structure/6OIM). The protein is shown as a ribbon, with bound sotorasib in orange. Other molecules are omitted for clarity.
 - **Distance map, closest-match plot and tables** — Calculated from the 12 representative PDB files in [Tatu Pantsar's Zenodo record, version 1.0.2](https://doi.org/10.5281/zenodo.3711537), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We selected Cα atoms, aligned the structures and summarized the distances.
 - [**Inhibitor structures**](figures/inhibitors.png) — RDKit drawings of the free compounds from PubChem records for [sotorasib](https://pubchem.ncbi.nlm.nih.gov/compound/137278711), [divarasib](https://pubchem.ncbi.nlm.nih.gov/compound/146624881) and [olomorasib](https://pubchem.ncbi.nlm.nih.gov/compound/156472638).

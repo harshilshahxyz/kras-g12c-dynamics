@@ -56,7 +56,7 @@ We aligned three separate examples to the first-use averages in Figure 1. Every 
 
 ### 6 · Three paths after frequent use
 
-![Three simulated paths over 30 months with a plateau, a rebound or a decline to zero](figures/06-three-paths.png)
+![Across 30 simulated months the steady path totals 486 days of use, the rebound 461 and the drop to zero 242](figures/06-three-paths.png)
 
 Our unit is a day with any use of one product. Month 1 includes first use. Each model month spans 30 days. For the illustrative ages we count 12 model months per year. A teen could also try a product once and stop. These three examples specifically explore the subset of scenarios that reach frequent use.
 

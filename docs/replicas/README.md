@@ -15,7 +15,15 @@ All five runs come from the same [Tatu Pantsar study](https://doi.org/10.1038/s4
 
 With the primary sampling times, switch I changed matches for 32 of 60 frames, switch II for 33 and both for 18. We counted 47 distinct frames with a change in at least one switch.
 
-![Five runs with 9, 9, 12, 8 and 9 switches-versus-whole match changes out of 12 frames. Corresponding control medians are 12, 12, 12, 11 and 12.](../figures/replicas.png)
+Each run contributed 12 snapshots. The last column gives the median count across 5,950 pairs of other protein segments of the same lengths.
+
+| Run | Switch I | Switch II | Both | Either | Control median |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | 6 | 5 | 2 | 9 | 12 |
+| 2 | 7 | 5 | 3 | 9 | 12 |
+| 3 | 5 | 12 | 5 | 12 | 12 |
+| 4 | 7 | 5 | 4 | 8 | 11 |
+| 5 | 7 | 6 | 4 | 9 | 12 |
 
 **The switch counts never exceeded the median for comparable pairs of segments elsewhere in the protein.** This held in all five primary comparisons. Across all three sampling sets, switch counts fell below the control median in 10 of 15 comparisons and tied it in five. Many control counts reached the maximum of 12, limiting how well the count can distinguish regions.
 
@@ -95,11 +103,10 @@ The default analysis runs offline with the included coordinates. These commands 
 ```sh
 python3 -m pip install -r requirements-analysis.txt
 python3 -m scripts.compare_replicas
-python3 -m scripts.plot_replicas
 python3 -m unittest discover -s tests -v
 ```
 
-The analysis writes two CSVs under `results/tables/` and a chart under `results/figures/`. A separate optional check verifies the included coordinates against the source files. It uses MDTraj and approximately 100 MB of HTTP range downloads on the first run. The extracted data stay under `data/processed/replica_frames/`.
+The analysis writes two CSVs under `results/tables/`. A separate optional check verifies the included coordinates against the source files. It uses MDTraj and approximately 100 MB of HTTP range downloads on the first run. The extracted data stay under `data/processed/replica_frames/`.
 
 ```sh
 python3 -m pip install mdtraj==1.11.1.post2
@@ -110,4 +117,4 @@ python3 -m scripts.replica_frames
 
 ### Credit
 
-We derived the centered coordinates, measurements and chart from Tatu Pantsar's [KRAS(G12C)–AMG 510 simulation data, v1.0.2](https://doi.org/10.5281/zenodo.3711537), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We selected frames, retained one atom per residue, removed translation and computed comparisons. We did not run new simulations.
+We derived the centered coordinates and measurements from Tatu Pantsar's [KRAS(G12C)–AMG 510 simulation data, v1.0.2](https://doi.org/10.5281/zenodo.3711537), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We selected frames, retained one atom per residue, removed translation and computed comparisons. We did not run new simulations.
