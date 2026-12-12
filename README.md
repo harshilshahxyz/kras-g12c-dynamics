@@ -1,55 +1,37 @@
-# KRAS G12C Dynamics
+![KRAS G12C Dynamics — the KRAS protein in blue and teal with sotorasib in orange, rendered from PDB 6OIM](docs/figures/kras-g12c.png)
 
-**How does the shape of KRAS G12C change over time when it is bound to different inhibitors?**
+We're studying how **KRAS G12C changes shape when an inhibitor is bound**. This mutation is a [treatment target in a subset of non-small cell lung cancers](https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq). Our independent, non-commercial project uses published molecular dynamics simulations to study the flexible parts of the protein.
 
-This independent, non-commercial research project aims to visualize KRAS G12C motion in published Desmond molecular dynamics simulations. The focus is on three inhibitors relevant to non-small cell lung cancer research.
+## What a whole-protein comparison can miss
 
-The [dataset inventory](data/manifest.csv) and an offline file checker are ready. Trajectory analysis and visualizations are planned.
+[**Tatu Pantsar's 2020 study**](https://doi.org/10.1038/s41598-020-68950-y) identified four states of sotorasib-bound KRAS and shared three snapshots of each.
 
-## Source datasets
+**Does each snapshot keep its closest match when we look only at the flexible regions known as switch I and switch II?**
 
-| Inhibitor | Compound ID | Zenodo record | Files | Size |
-| --- | --- | --- | ---: | ---: |
-| Sotorasib | AMG 510 | [Pantsar, 2020](https://doi.org/10.5281/zenodo.3711537) | 34 | 29.6 GB |
-| Divarasib | GDC-6036 | [Leini & Pantsar, 2023](https://doi.org/10.5281/zenodo.8332412) | 21 | 39.9 GB |
-| Olomorasib | LY3537982 | [Leini & Pantsar, 2023](https://doi.org/10.5281/zenodo.8332200) | 21 | 37.3 GB |
+We aligned all 66 pairs of snapshots. For each snapshot, we found its closest match across the protein and then repeated the comparison using each switch region separately.
 
-The repository tracks file metadata only. The [data guide](data/README.md) covers source licenses, local storage and how to verify individual downloads.
+**10 of the 12 snapshots had a different closest match in at least one switch region.** Five changed for switch I and eight for switch II. Three changed for both.
 
-## Get started
+![Closest matches changed for five snapshots in switch I and eight in switch II. Filled dots mark a different match from the whole-protein comparison.](docs/figures/closest.png)
 
-Run the checker from the repository root with Python 3.9 or newer. It uses the standard library and works offline without Desmond.
+For example, snapshot `S3_03` most closely resembled `S3_01` overall. Its closest match was `S4_03` in switch I and `S3_02` in switch II.
 
-```sh
-python3 scripts/check_data.py
-```
+The exact count depends on how the structures are aligned. When we excluded both switches from the alignment, **11 of 12** changed matches. These are selected snapshots from one study. They show how the choice of region affects structural comparisons and cannot establish how well a drug works in patients.
 
-On a fresh checkout, expect this output.
+[Methods and validation](docs/analysis.md) · [Closest matches](docs/closest.csv) · [All 66 pairs](docs/sotorasib-rmsd.csv) · [Analysis code](scripts/compare_snapshots.py)
 
-```text
-Zenodo inventory: 76 files, 106.8 GB
-No matching files in data/raw/. No files were verified.
-```
+## Three inhibitors, two simulation studies
 
-Once you have files in `data/raw/`, run the same command to compare their sizes and checksums with Zenodo's records. You can work with a single file at a time.
+![Chemical structures of sotorasib, divarasib and olomorasib drawn from PubChem records](docs/figures/inhibitors.png)
 
-## First analysis milestone
+| Inhibitor | Simulation data | Our progress |
+| --- | --- | --- |
+| **Sotorasib** · AMG 510 | [Pantsar, 2020](https://zenodo.org/records/3711537) | 12 representative structures compared |
+| **Divarasib** · GDC-6036 | [Leini & Pantsar, 2023](https://zenodo.org/records/8332412) | Files catalogued |
+| **Olomorasib** · LY3537982 | [Leini & Pantsar, 2023](https://zenodo.org/records/8332200) | Files catalogued |
 
-Start with the sotorasib trajectories from [Pantsar (2020)](https://doi.org/10.1038/s41598-020-68950-y). The first planned figure will show how far each replica's protein backbone moves from its starting structure over time. The two simulation setups, `Full` and `NAc`, will be plotted separately.
+Our next question is whether the same pattern holds across independent sotorasib simulations. We're keeping that question separate from comparisons across inhibitors, where differences in simulation design could affect the results.
 
-Before comparing inhibitors, document differences in protein constructs, simulation conditions and sampling across the sotorasib study and [Leini et al. (2025)](https://doi.org/10.1038/s41598-025-07532-2). Those differences can also affect the observed motion.
+[Related research](docs/analysis.md#related-research) · [Dataset inventory](data/manifest.csv) · [Sources and reuse](data/README.md) · [Figure credits](docs/analysis.md#figure-credits)
 
-## Repository layout
-
-| Directory | Purpose |
-| --- | --- |
-| [`data/`](data/) | Source inventory, local downloads and processed data |
-| [`notebooks/`](notebooks/) | Exploratory analyses |
-| [`src/kras_g12c_dynamics/`](src/kras_g12c_dynamics/) | Reusable analysis and visualization code |
-| [`scripts/`](scripts/) | Command-line utilities |
-| [`results/`](results/) | Local figures and tables |
-| [`tests/`](tests/) | Checks for the inventory and file verifier |
-
-Run the tests with `python3 -m unittest discover -s tests -v`.
-
-Maintained by [Harshil Shah (@harshilshahxyz)](https://github.com/harshilshahxyz).
+Maintained by [Harshil Shah](https://github.com/harshilshahxyz).

@@ -1,31 +1,25 @@
-# Working with the simulation data
+# Simulation data and reuse
 
-The [inventory](manifest.csv) lists the 76 files in three Zenodo records. Each row includes the path relative to `data/raw/`, the source DOI, record version, exact byte count and MD5 checksum supplied by Zenodo. Sizes in the [project overview](../README.md) cover every file in each record, including supplementary material.
+Our [inventory](manifest.csv) covers 76 files totaling 106.8 GB across three Zenodo deposits. Each entry records the path relative to `data/raw/`, the DOI, version, file size in bytes and original MD5 checksum.
 
-## Sources and reuse
+The [first analysis](../docs/analysis.md) uses 12 representative structures from the sotorasib record. The full simulation trajectories remain outside the repository.
 
-| Record | Contents | Reuse information |
-| --- | --- | --- |
-| [Sotorasib · v1.0.2](https://zenodo.org/records/3711537) | Desmond trajectories and topologies, structures, movies and a PyMOL session | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Tatu Pantsar, link the record and license, and identify any changes when sharing adapted material. |
-| [Divarasib · v1.0.1](https://zenodo.org/records/8332412) | Desmond trajectories and WaterMap output | No explicit reuse license listed on the record. |
-| [Olomorasib · v1.0.0](https://zenodo.org/records/8332200) | Desmond trajectories and WaterMap output | No explicit reuse license listed on the record. |
+## Sources
 
-[Leini et al. (2025)](https://doi.org/10.1038/s41598-025-07532-2) describe both the divarasib and olomorasib datasets as freely available. The article's license does not explicitly cover those separate deposits. Confirm the terms with the authors before redistributing files or publishing adapted material from those records.
+| Deposit | Contents | File count | Total size |
+| --- | --- | ---: | ---: |
+| [Sotorasib · v1.0.2](https://zenodo.org/records/3711537) | Trajectories, topologies, structures, movies and a PyMOL session | 34 | 29.6 GB |
+| [Divarasib · v1.0.1](https://zenodo.org/records/8332412) | Trajectories and WaterMap output | 21 | 39.9 GB |
+| [Olomorasib · v1.0.0](https://zenodo.org/records/8332200) | Trajectories and WaterMap output | 21 | 37.3 GB |
 
-Access to the [Desmond software](https://www.deshawresearch.com/resources.html) is licensed separately.
+Tatu Pantsar released the [sotorasib data](https://doi.org/10.5281/zenodo.3711537) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Our [methods and figure credits](../docs/analysis.md#figure-credits) describe the transformations applied to the representative coordinates.
 
-## Verify one file
+[Leini et al. (2025)](https://doi.org/10.1038/s41598-025-07532-2) describe the divarasib and olomorasib data as freely available. Neither record lists an explicit reuse license. We include their public file metadata only. Access to [Desmond software](https://www.deshawresearch.com/resources.html) is licensed separately.
 
-To try the checker with a small input, use the `6oim_min.pdb` structure (about 228 kB) from the [sotorasib record](https://zenodo.org/records/3711537).
+## File verification
 
-1. From the repository root, run `mkdir -p data/raw/sotorasib`.
-2. Save the file as `data/raw/sotorasib/6oim_min.pdb`, keeping the original filename.
-3. Run `python3 scripts/check_data.py`. If this is the only download, the expected result is `Verified 1 of 1 local files. Skipped 75 absent files.`
+The [offline checker](../scripts/check_data.py) compares each matching local file with its recorded size and checksum. Missing files are optional, so a partial dataset can be checked independently. Files with an unexpected size or checksum cause a nonzero exit status.
 
-For additional files, follow the paths in the inventory. The checker reads only local files with matching names. It skips missing entries and ignores unlisted files. A size or checksum mismatch returns a nonzero exit code. Check the filename and source version, then download a fresh copy if needed.
+The command `python3 scripts/check_data.py` runs from the repository root with Python 3.9 or newer and uses the standard library. Git excludes local inputs in `data/raw/`, intermediate files in `data/processed/` and generated results in `results/`.
 
-## Keep the originals separate
-
-- Keep original archives intact in `data/raw/` so they can be verified again.
-- Put extracted or transformed files in `data/processed/`. Record the source DOI, replica, software version and processing steps alongside each analysis.
-- Save generated figures and tables under `results/`. Git ignores local data and generated outputs by default. Review notebook outputs before committing them.
+[Project overview](../README.md) · [Analysis and reproduction commands](../docs/analysis.md#validation-and-reproducibility)
